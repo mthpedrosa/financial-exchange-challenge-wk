@@ -7,7 +7,7 @@ RUN go mod download
 
 COPY . .
 
-RUN go build -o worker ./cmd/main.go
+RUN CGO_ENABLED=0 GOOS=linux go build -o worker ./cmd
 
 FROM alpine:3.19
 

@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  worker:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: financial-worker
+    env_file:
+      - .env
